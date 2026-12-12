@@ -1,0 +1,13 @@
+{
+  "name": "handwriting-brain-short",
+  "version": "1.0.0",
+  "description": "1080x1920 30fps 75s 3D/2.5D psychology explainer video on Handwriting vs Typing",
+  "type": "module",
+  "scripts": {
+    "render": "node render.js"
+  },
+  "dependencies": {
+    "playwright": "^1.50.0",
+    "three": "^0.186.0"
+  }
+}
